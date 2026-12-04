@@ -1,0 +1,125 @@
+# Index of tips
+
+## git
+
+- [git-undo-last-commit](git/001-git-undo-last-commit.md) — Undo the last commit but keep its changes staged.
+- [git-amend-no-edit](git/002-git-amend-no-edit.md) — Add staged changes to the last commit without changing its message.
+- [git-log-graph](git/003-git-log-graph.md) — Show the whole history as a compact graph.
+- [git-stash-untracked](git/004-git-stash-untracked.md) — Stash changes including untracked files.
+- [git-stash-pop](git/005-git-stash-pop.md) — Reapply the latest stash and remove it from the stash list.
+- [git-diff-staged](git/006-git-diff-staged.md) — Show what is staged for the next commit.
+- [git-restore-file](git/007-git-restore-file.md) — Discard local changes to one file.
+- [git-unstage-file](git/008-git-unstage-file.md) — Remove a file from the staging area without losing changes.
+- [git-switch-previous](git/009-git-switch-previous.md) — Jump back to the branch you were on before.
+- [git-new-branch](git/010-git-new-branch.md) — Create a branch and switch to it.
+- [git-delete-merged-branch](git/011-git-delete-merged-branch.md) — Delete a local branch that is already merged.
+- [git-delete-remote-branch](git/012-git-delete-remote-branch.md) — Delete a branch on the remote.
+- [git-prune-remotes](git/013-git-prune-remotes.md) — Fetch and drop remote-tracking branches that no longer exist.
+- [git-blame-range](git/014-git-blame-range.md) — Show who last changed lines 10 to 20 of a file.
+- [git-show-file-at-commit](git/015-git-show-file-at-commit.md) — Print a file as it was at a given commit.
+- [git-cherry-pick](git/016-git-cherry-pick.md) — Apply one commit from another branch onto the current one.
+- [git-revert](git/017-git-revert.md) — Create a new commit that undoes an earlier one.
+- [git-reflog](git/018-git-reflog.md) — List where HEAD has been, to recover lost commits.
+- [git-clean-dry-run](git/019-git-clean-dry-run.md) — Preview which untracked files and folders would be removed.
+- [git-clean-force](git/020-git-clean-force.md) — Remove untracked files and folders.
+- [git-shortlog](git/021-git-shortlog.md) — Count commits per author.
+- [git-log-file](git/022-git-log-file.md) — Show the history of one file across renames.
+- [git-log-search](git/023-git-log-search.md) — Find commits that added or removed a piece of text.
+- [git-log-since](git/024-git-log-since.md) — Show commits from the last two weeks.
+- [git-diff-names](git/025-git-diff-names.md) — List files that differ from main.
+- [git-diff-stat](git/026-git-diff-stat.md) — Summarise changes per file.
+- [git-tag-annotated](git/027-git-tag-annotated.md) — Create an annotated tag.
+- [git-push-tags](git/028-git-push-tags.md) — Push all local tags to the remote.
+- [git-bisect-start](git/029-git-bisect-start.md) — Begin a binary search for the commit that introduced a bug.
+- [git-rebase-main](git/030-git-rebase-main.md) — Replay the current branch on top of main.
+- [git-rebase-abort](git/031-git-rebase-abort.md) — Cancel a rebase and return to the previous state.
+- [git-merge-no-ff](git/032-git-merge-no-ff.md) — Merge and always create a merge commit.
+- [git-merge-abort](git/033-git-merge-abort.md) — Cancel a merge that has conflicts.
+- [git-remote-list](git/034-git-remote-list.md) — List remotes with their URLs.
+- [git-set-upstream](git/035-git-set-upstream.md) — Push the current branch and track it on the remote.
+- [git-config-name](git/036-git-config-name.md) — Show the configured author name.
+- [git-alias](git/037-git-alias.md) — Create a short alias for a command.
+- [git-ignore-check](git/038-git-ignore-check.md) — Explain which ignore rule matches a path.
+- [git-ls-files](git/039-git-ls-files.md) — List every tracked file.
+- [git-count-commits](git/040-git-count-commits.md) — Count commits on the current branch.
+- [git-current-branch](git/041-git-current-branch.md) — Print the current branch name.
+- [git-last-commit](git/042-git-last-commit.md) — Show the last commit with the files it touched.
+- [git-worktree-add](git/043-git-worktree-add.md) — Check out another branch in a second folder.
+- [git-sparse-clone](git/044-git-sparse-clone.md) — Clone only the latest commit.
+- [git-grep](git/045-git-grep.md) — Search tracked files and show line numbers.
+- [git-add-patch](git/046-git-add-patch.md) — Stage changes hunk by hunk.
+- [git-commit-fixup](git/047-git-commit-fixup.md) — Record a fix meant to be squashed into an earlier commit.
+- [git-range-diff](git/048-git-range-diff.md) — Compare two versions of a branch.
+- [git-describe](git/049-git-describe.md) — Name the current commit after the nearest tag.
+- [git-archive](git/050-git-archive.md) — Export the current tree as a zip file.
+
+## shell
+
+- [sh-last-argument](shell/051-sh-last-argument.md) — Reuse the last argument of the previous command.
+- [sh-previous-dir](shell/052-sh-previous-dir.md) — Go back to the previous directory.
+- [sh-mkdir-parents](shell/053-sh-mkdir-parents.md) — Create nested folders in one step.
+- [sh-find-by-name](shell/054-sh-find-by-name.md) — Find files by name pattern.
+- [sh-find-large](shell/055-sh-find-large.md) — Find files larger than 100 MB.
+- [sh-find-recent](shell/056-sh-find-recent.md) — Find files changed in the last day.
+- [sh-disk-usage](shell/057-sh-disk-usage.md) — Show the size of each item in the current folder.
+- [sh-disk-free](shell/058-sh-disk-free.md) — Show free space per disk in readable units.
+- [sh-count-lines](shell/059-sh-count-lines.md) — Count the lines in a file.
+- [sh-head](shell/060-sh-head.md) — Show the first 20 lines of a file.
+- [sh-tail-follow](shell/061-sh-tail-follow.md) — Follow a log file as it grows.
+- [sh-grep-recursive](shell/062-sh-grep-recursive.md) — Search for text in all files below the current folder.
+- [sh-grep-invert](shell/063-sh-grep-invert.md) — Show lines that do not match.
+- [sh-grep-count](shell/064-sh-grep-count.md) — Count matching lines.
+- [sh-sort-unique](shell/065-sh-sort-unique.md) — Count duplicate lines, most frequent first.
+- [sh-cut-column](shell/066-sh-cut-column.md) — Print the second column of a CSV file.
+- [sh-awk-sum](shell/067-sh-awk-sum.md) — Sum the first column of a file.
+- [sh-sed-replace](shell/068-sh-sed-replace.md) — Replace text on every line. Without `-i` the file is left untouched.
+- [sh-tr-upper](shell/069-sh-tr-upper.md) — Convert a file to upper case.
+- [sh-xargs](shell/070-sh-xargs.md) — Run a command on every item from a list.
+- [sh-tee](shell/071-sh-tee.md) — Show output and save it to a file at once.
+- [sh-redirect-both](shell/072-sh-redirect-both.md) — Send both output and errors to one file.
+- [sh-background-job](shell/073-sh-background-job.md) — Run a command in the background.
+- [sh-jobs](shell/074-sh-jobs.md) — List background jobs of the current shell.
+- [sh-nohup](shell/075-sh-nohup.md) — Keep a command running after the terminal closes.
+- [sh-which](shell/076-sh-which.md) — Show which executable a command name resolves to.
+- [sh-env](shell/077-sh-env.md) — List environment variables in order.
+- [sh-export](shell/078-sh-export.md) — Set an environment variable for child processes.
+- [sh-history-search](shell/079-sh-history-search.md) — Search earlier commands.
+- [sh-alias](shell/080-sh-alias.md) — Define a shortcut for a command.
+- [sh-chmod-exec](shell/081-sh-chmod-exec.md) — Make a script executable.
+- [sh-chown](shell/082-sh-chown.md) — Change the owner and group of a file.
+- [sh-symlink](shell/083-sh-symlink.md) — Create a symbolic link.
+- [sh-tar-create](shell/084-sh-tar-create.md) — Pack a folder into a compressed archive.
+- [sh-tar-extract](shell/085-sh-tar-extract.md) — Unpack a compressed archive.
+- [sh-zip](shell/086-sh-zip.md) — Zip a folder with everything in it.
+- [sh-curl-headers](shell/087-sh-curl-headers.md) — Fetch only the response headers.
+- [sh-curl-json](shell/088-sh-curl-json.md) — Fetch JSON and pretty-print it.
+- [sh-curl-download](shell/089-sh-curl-download.md) — Download a file, following redirects.
+- [sh-port-in-use](shell/090-sh-port-in-use.md) — Show which process is using port 3000.
+- [sh-kill-by-name](shell/091-sh-kill-by-name.md) — Stop processes that match a command line.
+- [sh-ps-grep](shell/092-sh-ps-grep.md) — Find running processes by name.
+- [sh-top-memory](shell/093-sh-top-memory.md) — List the processes using the most memory.
+- [sh-uptime](shell/094-sh-uptime.md) — Show how long the machine has been up and its load.
+- [sh-date-iso](shell/095-sh-date-iso.md) — Print the current UTC time in ISO 8601 format.
+- [sh-watch](shell/096-sh-watch.md) — Rerun a command every two seconds.
+- [sh-time](shell/097-sh-time.md) — Measure how long a command takes.
+- [sh-diff-files](shell/098-sh-diff-files.md) — Compare two files in unified format.
+- [sh-diff-folders](shell/099-sh-diff-folders.md) — List files that differ between two folders.
+- [sh-ssh-copy-id](shell/100-sh-ssh-copy-id.md) — Install your public key on a server.
+- [sh-scp](shell/101-sh-scp.md) — Copy a file to a server over SSH.
+- [sh-rsync](shell/102-sh-rsync.md) — Sync a folder to a server, sending only changes.
+- [sh-ssh-tunnel](shell/103-sh-ssh-tunnel.md) — Forward a local port to a port on a server.
+- [sh-loop-files](shell/104-sh-loop-files.md) — Run a command for each matching file.
+- [sh-brace-expansion](shell/105-sh-brace-expansion.md) — Make a backup copy with one short command.
+- [sh-seq](shell/106-sh-seq.md) — Print the numbers from 1 to 10.
+- [sh-here-string](shell/107-sh-here-string.md) — Feed a variable to a command as input.
+- [sh-exit-code](shell/108-sh-exit-code.md) — Print the exit code of the last command.
+- [sh-set-strict](shell/109-sh-set-strict.md) — Make a script stop on errors and unset variables.
+- [sh-basename](shell/110-sh-basename.md) — Strip the folder and extension from a path.
+- [sh-dirname](shell/111-sh-dirname.md) — Print the folder part of a path.
+- [sh-realpath](shell/112-sh-realpath.md) — Print the absolute path of a file.
+- [sh-column](shell/113-sh-column.md) — Align CSV data into readable columns.
+- [sh-base64](shell/114-sh-base64.md) — Encode a file as Base64.
+- [sh-sha256](shell/115-sh-sha256.md) — Print the SHA-256 checksum of a file.
+- [sh-openssl-rand](shell/116-sh-openssl-rand.md) — Generate 16 random bytes as hex.
+- [sh-json-field](shell/117-sh-json-field.md) — Read one field from a JSON file.
+- [sh-ping-count](shell/118-sh-ping-count.md) — Send four pings and stop.
