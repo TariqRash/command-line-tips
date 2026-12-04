@@ -1,0 +1,19 @@
+name: Post a question
+on:
+  workflow_dispatch:
+    inputs:
+      title: {description: Question title, required: true}
+      body: {description: Question body, required: true}
+permissions:
+  discussions: write
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ inputs.title }}
+          BODY: ${{ inputs.body }}
+        run: |
+          gh api graphql -f query='mutation($r:ID!,$c:ID!,$t:String!,$b:String!){createDiscussion(input:{repositoryId:$r,categoryId:$c,title:$t,body:$b}){discussion{url}}}' \
+            -f r=R_kgDOWHVfNQ -f c=DIC_kwDOWHVfNc4DMsZk -f t="$TITLE" -f b="$BODY"
