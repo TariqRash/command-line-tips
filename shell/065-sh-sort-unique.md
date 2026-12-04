@@ -1,7 +1,7 @@
 # sh-sort-unique
 
 ```bash
-sort file \
+sort file | uniq -c | sort -rn
 ```
 
- uniq -c \| sort -rn|Count duplicate lines, most frequent first.
+Count duplicate lines, most frequent first.

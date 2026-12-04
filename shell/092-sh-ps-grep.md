@@ -1,7 +1,7 @@
 # sh-ps-grep
 
 ```bash
-ps aux \
+ps aux | grep nginx
 ```
 
- grep nginx|Find running processes by name.
+Find running processes by name.

@@ -1,7 +1,7 @@
 # sh-top-memory
 
 ```bash
-ps aux --sort=-%mem \
+ps aux --sort=-%mem | head
 ```
 
- head|List the processes using the most memory.
+List the processes using the most memory.

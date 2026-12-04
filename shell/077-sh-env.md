@@ -1,7 +1,7 @@
 # sh-env
 
 ```bash
-env \
+env | sort
 ```
 
- sort|List environment variables in order.
+List environment variables in order.
