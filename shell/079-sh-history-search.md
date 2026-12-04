@@ -1,7 +1,7 @@
 # sh-history-search
 
 ```bash
-history \
+history | grep ssh
 ```
 
- grep ssh|Search earlier commands.
+Search earlier commands.

@@ -1,7 +1,7 @@
 # sh-xargs
 
 ```bash
-find . -name "*.tmp" \
+find . -name "*.tmp" | xargs rm
 ```
 
- xargs rm|Run a command on every item from a list.
+Run a command on every item from a list.

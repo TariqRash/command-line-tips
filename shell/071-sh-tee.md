@@ -1,7 +1,7 @@
 # sh-tee
 
 ```bash
-make 2>&1 \
+make 2>&1 | tee build.log
 ```
 
- tee build.log|Show output and save it to a file at once.
+Show output and save it to a file at once.

@@ -1,7 +1,7 @@
 # sh-curl-json
 
 ```bash
-curl -s URL \
+curl -s URL | jq .
 ```
 
- jq .|Fetch JSON and pretty-print it.
+Fetch JSON and pretty-print it.
